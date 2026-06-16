@@ -11,6 +11,7 @@ const audio = new Audio("/sound/alarm.mp3")
 audio.loop = true
 
 const App = () => {
+  const[count,setCount] = useState(0);
   const[form] =Form.useForm()
 const[open,setOpen] = useState(false)
 const{alarms,setAlarms,deleteAlarms,updateAlarms} = useAlarm()
@@ -67,7 +68,7 @@ const[updateCount,setUpdateCount] = useState(0)
             <button onClick={()=>setOpen(true)}
              className="flex items-center justify-center px-4 py-2 bg-green-600 hover:bg-green-600 transition duration-300 active:scale-80 text-white rounded font-medium">
               <Plus className="w-3 h-3" />
-              Add Alarm
+              Add Alarm To Click
             </button>
           </div>
 
